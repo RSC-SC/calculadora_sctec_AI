@@ -1,6 +1,6 @@
 import sys
 
-from src.calculadora import dividir, fatorial, multiplicar, potencia, raiz_quadrada, somar, subtrair
+from src.calculadora import dividir, fatorial, media, multiplicar, potencia, raiz_quadrada, somar, subtrair
 
 
 def main():
@@ -13,6 +13,7 @@ def main():
     print(f"5! = {fatorial(5)}")
     print(f"√9 = {raiz_quadrada(9)}")
     print(f"√2.25 = {raiz_quadrada(2.25)}")
+    print(f"média de [1,2,3,4,5] = {media([1, 2, 3, 4, 5])}")
 
 
 if __name__ == "__main__":

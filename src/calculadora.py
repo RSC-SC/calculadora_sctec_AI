@@ -32,3 +32,9 @@ def raiz_quadrada(x):
     if x < 0:
         raise ValueError("Não é possível calcular raiz quadrada de número negativo")
     return x ** 0.5
+
+
+def media(numeros):
+    if not numeros:
+        raise ValueError("Não é possível calcular média de lista vazia")
+    return sum(numeros) / len(numeros)

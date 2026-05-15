@@ -1,6 +1,6 @@
 import pytest
 
-from src.calculadora import dividir, fatorial, multiplicar, potencia, raiz_quadrada, somar, subtrair
+from src.calculadora import dividir, fatorial, media, multiplicar, potencia, raiz_quadrada, somar, subtrair
 
 
 def test_somar():
@@ -57,3 +57,14 @@ def test_raiz_quadrada():
 def test_raiz_quadrada_negativo():
     with pytest.raises(ValueError):
         raiz_quadrada(-4)
+
+
+def test_media():
+    assert media([1, 2, 3, 4, 5]) == 3
+    assert media([10]) == 10
+    assert media([2.5, 3.5]) == 3.0
+
+
+def test_media_lista_vazia():
+    with pytest.raises(ValueError):
+        media([])
