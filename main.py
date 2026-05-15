@@ -1,6 +1,6 @@
 import sys
 
-from src.calculadora import somar, subtrair, multiplicar, dividir, potencia, fatorial
+from src.calculadora import dividir, fatorial, multiplicar, potencia, raiz_quadrada, somar, subtrair
 
 
 def main():
@@ -11,6 +11,8 @@ def main():
     print(f"10 / 2 = {dividir(10, 2)}")
     print(f"2 ^ 8 = {potencia(2, 8)}")
     print(f"5! = {fatorial(5)}")
+    print(f"√9 = {raiz_quadrada(9)}")
+    print(f"√2.25 = {raiz_quadrada(2.25)}")
 
 
 if __name__ == "__main__":

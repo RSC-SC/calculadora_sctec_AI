@@ -26,3 +26,9 @@ def fatorial(n):
     if n == 0:
         return 1
     return n * fatorial(n - 1)
+
+
+def raiz_quadrada(x):
+    if x < 0:
+        raise ValueError("Não é possível calcular raiz quadrada de número negativo")
+    return x ** 0.5
