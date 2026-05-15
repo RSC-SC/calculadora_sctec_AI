@@ -1,3 +1,5 @@
+import sys
+
 from src.calculadora import somar, subtrair, multiplicar, dividir, potencia, fatorial
 
 
@@ -12,4 +14,8 @@ def main():
 
 
 if __name__ == "__main__":
-    main()
+    if len(sys.argv) > 1 and sys.argv[1] == "--server":
+        from src.health import serve
+        serve()
+    else:
+        main()
